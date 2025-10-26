@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animations</title>
+    <style>
+        .child{
+            display: inline-block;
+            align-items: center;
+            padding: 10px 20px ;
+            background-color: #f8f9fa;
+            border-bottom: 1px solid #ccc;
+
+        }
+        .dropdown{
+            display: none;
+            min-width: 160px;
+            position: absolute;
+            font-size: 30px;
+        }
+        .hlo{
+            position: relative;
+            border: none;
+            background-color: none;
+
+        }
+
+        .child:hover .dropdown{
+            display: block;
+            background-color: #ccc;
+            transition-property: background-color;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child">
+            <h1 class="hlo">courses</h1>
+            <div class="dropdown">
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JAVA</p>
+            <p>PYTHON</p>
+            </div>
+        </div>
+        <div class="child">
+            <h1 class="hlo">tutorials</h1>
+            <div class="dropdown">
+                <p>HTML tutorials</p>
+                <p>CSS tutorials</p>
+                <p>JAVA tutorials</p>
+                <p>PYTHON tutorials</p>
+
+            </div>
+        </div>
+        <div class="child">
+            <h1 class="hlo">pratice</h1>
+            <div class="dropdown">
+                <p>problems</p>
+                <p>contests</p>
+            </div>
+
+        </div>
+        <div class="child">
+            <h1 class="hlo">jobs</h1>
+            <div class="dropdown">
+                <p>internship</p>
+                <p>hiring</p>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
